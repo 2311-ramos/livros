@@ -1,0 +1,102 @@
+[
+    {
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "editora": "Companhia das Letras",
+        "ano": 1949,
+        "sinopse": "Em um futuro distópico, um homem se rebela contra o regime totalitário do Grande Irmão.",
+        "paginas": 416,
+        "genero": ["distopia", "ficção científica"],
+        "preco": 54.90
+    },
+    {
+        "titulo": "Dom Casmurro",
+        "autor": "Machado de Assis",
+        "editora": "Antofágica",
+        "ano": 1899,
+        "sinopse": "Bento Santiago narra sua vida e sua dúvida incurável sobre a fidelidade de Capitu.",
+        "paginas": 400,
+        "genero": ["clássico", "realismo"],
+        "preco": 45.00
+    },
+    {
+        "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+        "autor": "J.R.R. Tolkien",
+        "editora": "HarperCollins",
+        "ano": 1954,
+        "sinopse": "Um hobbit recebe a missão de destruir um anel maligno e salvar a Terra Média.",
+        "paginas": 576,
+        "genero": ["fantasia", "aventura"],
+        "preco": 129.90
+    },
+    {
+        "titulo": "Orgulho e Preconceito",
+        "autor": "Jane Austen",
+        "editora": "Zahar",
+        "ano": 1813,
+        "sinopse": "A relação turbulenta entre a perspicaz Elizabeth Bennet e o rico aristocrata Fitzwilliam Darcy.",
+        "paginas": 424,
+        "genero": ["romance", "clássico"],
+        "preco": 59.90
+    },
+    {
+        "titulo": "Duna",
+        "autor": "Frank Herbert",
+        "editora": "Aleph",
+        "ano": 1965,
+        "sinopse": "Em um planeta deserto, famílias nobres lutam pelo controle da substância mais valiosa do universo.",
+        "paginas": 680,
+        "genero": ["ficção científica", "épico"],
+        "preco": 110.00
+    },
+    {
+        "titulo": "Cem Anos de Solidão",
+        "autor": "Gabriel García Márquez",
+        "editora": "Record",
+        "ano": 1967,
+        "sinopse": "A ascensão e queda da família Buendía na mítica cidade de Macondo.",
+        "paginas": 448,
+        "genero": ["realismo mágico", "clássico"],
+        "preco": 62.00
+    },
+    {
+        "titulo": "Neuromancer",
+        "autor": "William Gibson",
+        "editora": "Aleph",
+        "ano": 1984,
+        "sinopse": "Um hacker decadente é contratado para uma última missão no ciberespaço.",
+        "paginas": 320,
+        "genero": ["cyberpunk", "ficção científica"],
+        "preco": 56.00
+    },
+    {
+        "titulo": "O Alquimista",
+        "autor": "Paulo Coelho",
+        "editora": "Paralela",
+        "ano": 1988,
+        "sinopse": "O jovem pastor Santiago viaja da Espanha ao Egito em busca de um tesouro escondido.",
+        "paginas": 208,
+        "genero": ["ficção", "espiritualidade"],
+        "preco": 39.90
+    },
+    {
+        "titulo": "A Menina que Roubava Livros",
+        "autor": "Markus Zusak",
+        "editora": "Intrínseca",
+        "ano": 2005,
+        "sinopse": "Durante a 2ª Guerra Mundial, Liesel Meminger encontra consolo nos livros que rouba.",
+        "paginas": 480,
+        "genero": ["drama", "histórico"],
+        "preco": 49.90
+    },
+    {
+        "titulo": "Sherlock Holmes: Um Estudo em Vermelho",
+        "autor": "Arthur Conan Doyle",
+        "editora": "L&PM",
+        "ano": 1887,
+        "sinopse": "O primeiro encontro entre Dr. Watson e o detetive consultor Sherlock Holmes.",
+        "paginas": 160,
+        "genero": ["mistério", "policial"],
+        "preco": 22.90
+    }
+]
